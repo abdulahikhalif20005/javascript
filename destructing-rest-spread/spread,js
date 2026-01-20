@@ -1,0 +1,6 @@
+const a = [1, 2, 8];
+const b = [3, 4, 12];
+
+const merged = [...a, ...b];
+console.log(merged);
+// [1, 2, 3, 4]

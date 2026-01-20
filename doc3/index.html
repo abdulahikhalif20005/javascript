@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>DOM Adding Example</title>
+</head>
+
+<body>
+
+    <h2 id="mainHeading">DOM Demonstration</h2>
+    <div id="container"></div>
+
+    <script>
+        // Add "Hello World"
+        let hello = document.createElement("h1");
+        hello.textContent = "Hello World!";
+        document.body.appendChild(hello);
+
+        // Create a paragraph
+        let para = document.createElement("p");
+        para.textContent = "This paragraph is added using createElement() and appendChild().";
+        document.body.appendChild(para);
+
+        // Insert paragraph before heading
+        let newPara = document.createElement("p");
+        newPara.textContent = "This paragraph is inserted before the heading using insertBefore().";
+        let heading = document.getElementById("mainHeading");
+        document.body.insertBefore(newPara, heading);
+
+        // Add a button inside the div
+        let btn = document.createElement("button");
+        btn.textContent = "Click Me";
+        document.getElementById("container").appendChild(btn);
+    </script>
+
+</body>
+
+</html>

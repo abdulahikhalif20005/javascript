@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>JavaScript Form Events</title>
+
+    <script>
+        // Page load
+        function pageLoaded() {
+            alert("Page Loaded Successfully!");
+        }
+
+        // Button click
+        function showMessage() {
+            document.getElementById("msg").innerHTML = "Button Clicked!";
+        }
+
+        // Input change
+        function nameChanged() {
+            document.getElementById("status").innerHTML = "Name changed!";
+        }
+
+        // Key down
+        function keyPressed() {
+            document.getElementById("status").innerHTML = "Key is being pressed...";
+        }
+
+        // Focus event
+        function inputFocused() {
+            document.getElementById("status").innerHTML = "Input box focused";
+        }
+
+        // Blur event
+        function inputBlurred() {
+            document.getElementById("status").innerHTML = "Input box lost focus";
+        }
+
+        // Form submit
+        function submitForm() {
+            alert("Form submitted!");
+            return false;   // stop actual submission
+        }
+
+        // Form reset
+        function resetForm() {
+            alert("Form reset!");
+        }
+    </script>
+</head>
+
+<body onload="pageLoaded()">
+
+    <h2>JavaScript Events with Form Events</h2>
+
+    <button onclick="showMessage()">Click</button>
+    <p id="msg"></p>
+
+    <hr>
+
+    <form onsubmit="return submitForm()" onreset="resetForm()">
+
+        Name: <input type="text" onchange="nameChanged()" onkeydown="keyPressed()" onfocus="inputFocused()"
+            onblur="inputBlurred()">
+
+        <br><br>
+
+        Email: <input type="email" onfocus="inputFocused()" onblur="inputBlurred()">
+
+        <br><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+
+    <p id="status"></p>
+
+</body>
+
+</html>

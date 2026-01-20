@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Math Modules Example</title>
+
+    <style>
+        body {
+            font-family: system-ui, sans-serif;
+            padding: 2rem;
+        }
+
+        button {
+            margin-right: 8px;
+            padding: 10px 14px;
+            font-size: 15px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Math Operations Using Javascript Modules</h1>
+
+    <button id="add">Add</button>
+    <button id="sub">Subtract</button>
+    <button id="mul">Multiply</button>
+    <button id="div">Divide</button>
+
+    <script type="module">
+        import {
+            add,
+            subtract,
+            multiply,
+            divide
+        } from "./modules/math.js";
+
+        const a = 10;
+        const b = 5;
+
+        document.getElementById("add").onclick = () =>
+            alert(`Add: ${add(a, b)}`);
+
+        document.getElementById("sub").onclick = () =>
+            alert(`Subtract: ${subtract(a, b)}`);
+
+        document.getElementById("mul").onclick = () =>
+            alert(`Multiply: ${multiply(a, b)}`);
+
+        document.getElementById("div").onclick = () =>
+            alert(`Divide: ${divide(a, b)}`);
+    </script>
+
+</body>
+
+</html>

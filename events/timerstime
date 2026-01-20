@@ -1,0 +1,10 @@
+try {
+    let firstName
+    console.log(firstName.toUpperCase())
+
+} catch (error) {
+    console.log("You have a error in your code please fix,i will crash")
+
+} finally {
+    console.log("this will run regardless of the error")
+}
